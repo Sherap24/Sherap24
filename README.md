@@ -1,25 +1,58 @@
-# Asahi Lama Sherpa
+<a href="https://www.asahilamasherpa.com"><img src="assets/banner.svg" alt="Asahi Lama Sherpa. I build AI products and measure whether they work." width="100%"></a>
 
-**ML & full-stack engineer**
+Computer science and math at Mississippi State, graduating May 2027.<br>
+**Looking for full-time AI engineer and forward deployed engineer roles.**
 
-I build software that watches, predicts or plays along, from basketball video analysis to anime hand signs on a webcam.
+[Portfolio](https://www.asahilamasherpa.com) · [LinkedIn](https://www.linkedin.com/in/asahi-lama-sherpa/) · [doc.asahi24@gmail.com](mailto:doc.asahi24@gmail.com)
 
-More about me and the work: [asahilamasherpa.com](https://www.asahilamasherpa.com)
+## Try these now
 
-## Things I've made
+### NotADegen: ask Claude about my soccer forecasts
 
-**[All-Net-AI](https://github.com/Sherap24/All-Net-AI)**: film a shooting session on your phone and get evidence for each shot.
-An Expo app uploads the video, and a FastAPI server and worker analyze it with a trained ball detector. It's in beta, not hosted, and can't reliably call makes yet.
+<a href="https://github.com/Sherap24/NotADegen"><img src="https://raw.githubusercontent.com/Sherap24/NotADegen/main/docs/img/mcp-session.gif" alt="Replay of a Claude Code session: Claude calls the NotADegen server and answers with a record ID" width="640"></a>
 
-**[NotADegen](https://github.com/Sherap24/NotADegen)**: football forecasts, written to a tamper-evident ledger before kickoff.
-In a separate 376-match Champions League backtest, its models beat a naive baseline by 0.07 to 0.08 log loss.
+Premier League forecasts, published before kickoff in a tamper-evident record. An MCP server lets Claude look them up and cite the exact entry. On the project's own 20-question test, Claude got all 20 right in one run, including 7 it had to refuse.
 
-**[Jutsunami](https://github.com/Sherap24/Jutsunami)**: make an anime hand sign at your webcam and the effect fires.
-It knows six moves and runs entirely on your own machine.
+<!-- forecast starts -->
+> **Next forecast: Coventry City v Brentford**, 30 Dec 2026, 19:30 UTC  
+> Coventry City 19% · Draw 22% · Brentford 59%
+<!-- forecast ends -->
 
-**[rula-worker-activity](https://github.com/Sherap24/rula-worker-activity)**: recognizes what a construction worker is doing from video.
-It scored 94% on people it had never seen, then 20% on 10 phone clips. The write-up reports both.
+<sub>Football data provided by the Football-Data.org API.</sub>
 
-## Away from the keyboard
+[Live forecasts](https://www.asahilamasherpa.com/notadegen/live) · [Code](https://github.com/Sherap24/NotADegen) · `Python` `MCP` `DuckDB` `GitHub Actions`
 
-Two-time national debate champion. I'm also into football and anime.
+<details>
+<summary>Ask it yourself in Claude Code</summary>
+
+You need [uv](https://docs.astral.sh/uv/getting-started/installation/). [Read the script](https://github.com/Sherap24/NotADegen/blob/main/mcp_server/server.py) first, because it runs on your computer.
+
+```bash
+claude mcp add notadegen -- uv run https://raw.githubusercontent.com/Sherap24/NotADegen/main/mcp_server/server.py
+```
+
+</details>
+
+### Jutsunami Online: a hand-sign duel on your webcam
+
+<a href="https://jutsunami.playa.workers.dev/?demo=1"><img src="https://raw.githubusercontent.com/Sherap24/Jutsunami-Online/main/docs/media/gameplay.gif" alt="Two cartoon fighters trade hits in a Jutsunami Online duel" width="640"></a><br>
+<sub>Highlights from a local match, with signs entered from the keyboard.</sub>
+
+Two players race through the same hand signs. Tracking runs in the browser, and each match gets its own Cloudflare Durable Object. No friend around? Fight the bot.
+
+[Watch the demo, no webcam needed](https://jutsunami.playa.workers.dev/?demo=1) · [Play](https://jutsunami.playa.workers.dev/) · [Code](https://github.com/Sherap24/Jutsunami-Online) · `TypeScript` `React` `MediaPipe` `WebSockets`
+
+## Also built
+
+**[Airball](https://github.com/Sherap24/All-Net-AI)** turns a phone video of a basketball session into a list of shots. On the three clips I built it with, it found all 19 shots, called 14 correctly and marked the other 5 uncertain. New courts are next.<br>
+`Python` `FastAPI` `React Native` `RF-DETR` `Docker`
+
+**[Construction activity recognition](https://github.com/Sherap24/rula-worker-activity)** scored 94% on people it had never seen, then 20% on 10 of my own phone clips. The write-up shows both numbers and what I found when I looked into the drop.<br>
+`Python` `MediaPipe` `scikit-learn`
+
+**[Jutsunami](https://github.com/Sherap24/Jutsunami)** is the desktop original: make a hand sign, and two live clones copy you.<br>
+`Python` `OpenCV` `MediaPipe`
+
+---
+
+I build with coding agents: Claude Code, Codex and Cursor. Two-time national debate champion. Too much soccer and anime.
