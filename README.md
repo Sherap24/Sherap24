@@ -15,7 +15,7 @@ Premier League forecasts, published before kickoff in a tamper-evident record. A
 
 <!-- forecast starts -->
 > **Next forecast: Coventry City v Brentford**, 30 Dec 2026, 19:30 UTC  
-> Coventry City 19% · Draw 22% · Brentford 59%
+> Coventry City 18% · Draw 22% · Brentford 59%
 <!-- forecast ends -->
 
 <sub>Football data provided by the Football-Data.org API.</sub>
