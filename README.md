@@ -15,7 +15,7 @@ Premier League forecasts, published before kickoff in a tamper-evident record. A
 
 <!-- forecast starts -->
 > **Next forecast: Leeds United v Everton**, 1 Jan 2027, 20:00 UTC  
-> Leeds United 46% · Draw 30% · Everton 24%
+> Leeds United 48% · Draw 30% · Everton 22%
 <!-- forecast ends -->
 
 <sub>Football data provided by the Football-Data.org API.</sub>
