@@ -14,8 +14,8 @@ Computer science and math at Mississippi State, graduating May 2027.<br>
 Premier League forecasts, published before kickoff in a tamper-evident record. An MCP server lets Claude look them up and cite the exact entry. On the project's own 20-question test, Claude got all 20 right in one run, including 7 it had to refuse.
 
 <!-- forecast starts -->
-> **Next forecast: Coventry City v Brentford**, 30 Dec 2026, 19:30 UTC  
-> Coventry City 18% · Draw 22% · Brentford 59%
+> **Next forecast: Leeds United v Everton**, 1 Jan 2027, 20:00 UTC  
+> Leeds United 46% · Draw 30% · Everton 24%
 <!-- forecast ends -->
 
 <sub>Football data provided by the Football-Data.org API.</sub>
